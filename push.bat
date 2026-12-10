@@ -2,5 +2,5 @@
 cd /d "%~dp0"
 git add .
 git commit -m "Update code: %date% %time%"
-git push
+git push origin master
 pause
