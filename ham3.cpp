@@ -1,5 +1,7 @@
 # include <stdio.h>
 # include <math.h>
+int nguyen_to(){
+}
 double tu_so(double n, int k){
      return pow(n, k);
 
