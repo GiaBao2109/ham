@@ -1,5 +1,7 @@
 # include <stdio.h>
 # include <math.h>
+void ohio(){
+}
 int main (){
 	int n;
 	int s=0;
