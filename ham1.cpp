@@ -4,6 +4,9 @@ int luy_thua(int n){
 	for (int i=1;i<=n;i++) tich*=i;
 	return tich;
 }
+int nguyento(int n){
+	
+}
 
 int main (){
 	int n;
